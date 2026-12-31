@@ -83,3 +83,1025 @@
   to = "/404.html"
   status = 410
   force = true
+
+# Selective SolarSavingsAI -> Rebate Atlas redirects. All destinations verified with HTTP 200.
+
+[[redirects]]
+from = "/article/federal-solar-tax-credit-2026-complete-guide/"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/article/federal-solar-tax-credit-2026-complete-guide"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/article/solar-battery-storage-worth-investment-2026/"
+to = "https://rebateatlas.org/guides/solar-vs-battery"
+status = 301
+force = true
+
+[[redirects]]
+from = "/article/solar-battery-storage-worth-investment-2026"
+to = "https://rebateatlas.org/guides/solar-vs-battery"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/best-ev-solar-chargers/"
+to = "https://rebateatlas.org/guides/best-ev-solar-chargers"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/best-ev-solar-chargers"
+to = "https://rebateatlas.org/guides/best-ev-solar-chargers"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/best-solar-roof-tiles/"
+to = "https://rebateatlas.org/guides/solar-roof-tiles"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/best-solar-roof-tiles"
+to = "https://rebateatlas.org/guides/solar-roof-tiles"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/most-efficient-solar-panels/"
+to = "https://rebateatlas.org/guides/most-efficient-solar-panels"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best/most-efficient-solar-panels"
+to = "https://rebateatlas.org/guides/most-efficient-solar-panels"
+status = 301
+force = true
+
+[[redirects]]
+from = "/compare/solar-battery-vs-grid-tied/"
+to = "https://rebateatlas.org/guides/solar-vs-battery"
+status = 301
+force = true
+
+[[redirects]]
+from = "/compare/solar-battery-vs-grid-tied"
+to = "https://rebateatlas.org/guides/solar-vs-battery"
+status = 301
+force = true
+
+[[redirects]]
+from = "/guide/solar-tax-credits-guide/"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/guide/solar-tax-credits-guide"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/guide/solar-tax-credits-incentives/"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/guide/solar-tax-credits-incentives"
+to = "https://rebateatlas.org/guides/25d-clean-energy-credit"
+status = 301
+force = true
+
+[[redirects]]
+from = "/reviews/enphase-microinverters-review/"
+to = "https://rebateatlas.org/guides/enphase-microinverters"
+status = 301
+force = true
+
+[[redirects]]
+from = "/reviews/enphase-microinverters-review"
+to = "https://rebateatlas.org/guides/enphase-microinverters"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-alabama/"
+to = "https://rebateatlas.org/solar-rebates/alabama/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-alabama"
+to = "https://rebateatlas.org/solar-rebates/alabama/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-alaska/"
+to = "https://rebateatlas.org/solar-rebates/alaska/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-alaska"
+to = "https://rebateatlas.org/solar-rebates/alaska/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-arizona/"
+to = "https://rebateatlas.org/solar-rebates/arizona/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-arizona"
+to = "https://rebateatlas.org/solar-rebates/arizona/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-arkansas/"
+to = "https://rebateatlas.org/solar-rebates/arkansas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-arkansas"
+to = "https://rebateatlas.org/solar-rebates/arkansas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-california/"
+to = "https://rebateatlas.org/solar-rebates/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-california"
+to = "https://rebateatlas.org/solar-rebates/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-colorado/"
+to = "https://rebateatlas.org/solar-rebates/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-colorado"
+to = "https://rebateatlas.org/solar-rebates/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-connecticut/"
+to = "https://rebateatlas.org/solar-rebates/connecticut/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-connecticut"
+to = "https://rebateatlas.org/solar-rebates/connecticut/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-delaware/"
+to = "https://rebateatlas.org/solar-rebates/delaware/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-delaware"
+to = "https://rebateatlas.org/solar-rebates/delaware/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-florida/"
+to = "https://rebateatlas.org/solar-rebates/florida/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-florida"
+to = "https://rebateatlas.org/solar-rebates/florida/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-georgia/"
+to = "https://rebateatlas.org/solar-rebates/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-georgia"
+to = "https://rebateatlas.org/solar-rebates/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-hawaii/"
+to = "https://rebateatlas.org/solar-rebates/hawaii/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-hawaii"
+to = "https://rebateatlas.org/solar-rebates/hawaii/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-idaho/"
+to = "https://rebateatlas.org/solar-rebates/idaho/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-idaho"
+to = "https://rebateatlas.org/solar-rebates/idaho/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-illinois/"
+to = "https://rebateatlas.org/solar-rebates/illinois/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-illinois"
+to = "https://rebateatlas.org/solar-rebates/illinois/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-indiana/"
+to = "https://rebateatlas.org/solar-rebates/indiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-indiana"
+to = "https://rebateatlas.org/solar-rebates/indiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-iowa/"
+to = "https://rebateatlas.org/solar-rebates/iowa/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-iowa"
+to = "https://rebateatlas.org/solar-rebates/iowa/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-kansas/"
+to = "https://rebateatlas.org/solar-rebates/kansas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-kansas"
+to = "https://rebateatlas.org/solar-rebates/kansas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-kentucky/"
+to = "https://rebateatlas.org/solar-rebates/kentucky/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-kentucky"
+to = "https://rebateatlas.org/solar-rebates/kentucky/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-louisiana/"
+to = "https://rebateatlas.org/solar-rebates/louisiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-louisiana"
+to = "https://rebateatlas.org/solar-rebates/louisiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-maine/"
+to = "https://rebateatlas.org/solar-rebates/maine/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-maine"
+to = "https://rebateatlas.org/solar-rebates/maine/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-maryland/"
+to = "https://rebateatlas.org/solar-rebates/maryland/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-maryland"
+to = "https://rebateatlas.org/solar-rebates/maryland/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-massachusetts/"
+to = "https://rebateatlas.org/solar-rebates/massachusetts/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-massachusetts"
+to = "https://rebateatlas.org/solar-rebates/massachusetts/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-michigan/"
+to = "https://rebateatlas.org/solar-rebates/michigan/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-michigan"
+to = "https://rebateatlas.org/solar-rebates/michigan/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-minnesota/"
+to = "https://rebateatlas.org/solar-rebates/minnesota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-minnesota"
+to = "https://rebateatlas.org/solar-rebates/minnesota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-mississippi/"
+to = "https://rebateatlas.org/solar-rebates/mississippi/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-mississippi"
+to = "https://rebateatlas.org/solar-rebates/mississippi/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-missouri/"
+to = "https://rebateatlas.org/solar-rebates/missouri/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-missouri"
+to = "https://rebateatlas.org/solar-rebates/missouri/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-montana/"
+to = "https://rebateatlas.org/solar-rebates/montana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-montana"
+to = "https://rebateatlas.org/solar-rebates/montana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-nebraska/"
+to = "https://rebateatlas.org/solar-rebates/nebraska/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-nebraska"
+to = "https://rebateatlas.org/solar-rebates/nebraska/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-nevada/"
+to = "https://rebateatlas.org/solar-rebates/nevada/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-nevada"
+to = "https://rebateatlas.org/solar-rebates/nevada/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-hampshire/"
+to = "https://rebateatlas.org/solar-rebates/new-hampshire/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-hampshire"
+to = "https://rebateatlas.org/solar-rebates/new-hampshire/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-jersey/"
+to = "https://rebateatlas.org/solar-rebates/new-jersey/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-jersey"
+to = "https://rebateatlas.org/solar-rebates/new-jersey/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-mexico/"
+to = "https://rebateatlas.org/solar-rebates/new-mexico/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-mexico"
+to = "https://rebateatlas.org/solar-rebates/new-mexico/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-york/"
+to = "https://rebateatlas.org/solar-rebates/new-york/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-new-york"
+to = "https://rebateatlas.org/solar-rebates/new-york/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-north-carolina/"
+to = "https://rebateatlas.org/solar-rebates/north-carolina/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-north-carolina"
+to = "https://rebateatlas.org/solar-rebates/north-carolina/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-north-dakota/"
+to = "https://rebateatlas.org/solar-rebates/north-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-north-dakota"
+to = "https://rebateatlas.org/solar-rebates/north-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-ohio/"
+to = "https://rebateatlas.org/solar-rebates/ohio/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-ohio"
+to = "https://rebateatlas.org/solar-rebates/ohio/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-oklahoma/"
+to = "https://rebateatlas.org/solar-rebates/oklahoma/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-oklahoma"
+to = "https://rebateatlas.org/solar-rebates/oklahoma/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-oregon/"
+to = "https://rebateatlas.org/solar-rebates/oregon/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-oregon"
+to = "https://rebateatlas.org/solar-rebates/oregon/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-pennsylvania/"
+to = "https://rebateatlas.org/solar-rebates/pennsylvania/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-pennsylvania"
+to = "https://rebateatlas.org/solar-rebates/pennsylvania/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-rhode-island/"
+to = "https://rebateatlas.org/solar-rebates/rhode-island/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-rhode-island"
+to = "https://rebateatlas.org/solar-rebates/rhode-island/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-south-carolina/"
+to = "https://rebateatlas.org/solar-rebates/south-carolina/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-south-carolina"
+to = "https://rebateatlas.org/solar-rebates/south-carolina/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-south-dakota/"
+to = "https://rebateatlas.org/solar-rebates/south-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-south-dakota"
+to = "https://rebateatlas.org/solar-rebates/south-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-tennessee/"
+to = "https://rebateatlas.org/solar-rebates/tennessee/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-tennessee"
+to = "https://rebateatlas.org/solar-rebates/tennessee/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-texas/"
+to = "https://rebateatlas.org/solar-rebates/texas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-texas"
+to = "https://rebateatlas.org/solar-rebates/texas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-utah/"
+to = "https://rebateatlas.org/solar-rebates/utah/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-utah"
+to = "https://rebateatlas.org/solar-rebates/utah/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-vermont/"
+to = "https://rebateatlas.org/solar-rebates/vermont/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-vermont"
+to = "https://rebateatlas.org/solar-rebates/vermont/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-virginia/"
+to = "https://rebateatlas.org/solar-rebates/virginia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-virginia"
+to = "https://rebateatlas.org/solar-rebates/virginia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-washington/"
+to = "https://rebateatlas.org/solar-rebates/washington/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-washington"
+to = "https://rebateatlas.org/solar-rebates/washington/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-west-virginia/"
+to = "https://rebateatlas.org/solar-rebates/west-virginia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-west-virginia"
+to = "https://rebateatlas.org/solar-rebates/west-virginia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-wisconsin/"
+to = "https://rebateatlas.org/solar-rebates/wisconsin/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-wisconsin"
+to = "https://rebateatlas.org/solar-rebates/wisconsin/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-wyoming/"
+to = "https://rebateatlas.org/solar-rebates/wyoming/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates-incentives-wyoming"
+to = "https://rebateatlas.org/solar-rebates/wyoming/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates/"
+to = "https://rebateatlas.org/states/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/solar-rebates"
+to = "https://rebateatlas.org/states/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/states/"
+to = "https://rebateatlas.org/states/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/states"
+to = "https://rebateatlas.org/states/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/cass-county-electric-cooperative/"
+to = "https://rebateatlas.org/states/north-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/cass-county-electric-cooperative"
+to = "https://rebateatlas.org/states/north-dakota/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/central-alabama-electric-cooperative/"
+to = "https://rebateatlas.org/states/alabama/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/central-alabama-electric-cooperative"
+to = "https://rebateatlas.org/states/alabama/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/cobb-emc/"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/cobb-emc"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/duke-energy-florida/"
+to = "https://rebateatlas.org/utilities/duke-energy-florida/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/duke-energy-florida"
+to = "https://rebateatlas.org/utilities/duke-energy-florida/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/entergy-louisiana/"
+to = "https://rebateatlas.org/utilities/entergy-louisiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/entergy-louisiana"
+to = "https://rebateatlas.org/utilities/entergy-louisiana/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/entergy-texas/"
+to = "https://rebateatlas.org/states/texas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/entergy-texas"
+to = "https://rebateatlas.org/states/texas/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/flint-energies/"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/flint-energies"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/fort-collins-utilities/"
+to = "https://rebateatlas.org/states/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/fort-collins-utilities"
+to = "https://rebateatlas.org/states/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/georgia-power/"
+to = "https://rebateatlas.org/utilities/georgia-power/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/georgia-power"
+to = "https://rebateatlas.org/utilities/georgia-power/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/jackson-emc/"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/jackson-emc"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/national-grid-ma/"
+to = "https://rebateatlas.org/utilities/national-grid-ma/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/national-grid-ma"
+to = "https://rebateatlas.org/utilities/national-grid-ma/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/palo-alto-utilities/"
+to = "https://rebateatlas.org/states/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/palo-alto-utilities"
+to = "https://rebateatlas.org/states/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/pso/"
+to = "https://rebateatlas.org/utilities/pso/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/pso"
+to = "https://rebateatlas.org/utilities/pso/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/rocky-mountain-power-ut/"
+to = "https://rebateatlas.org/states/utah/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/rocky-mountain-power-ut"
+to = "https://rebateatlas.org/states/utah/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/roseville-electric-utility/"
+to = "https://rebateatlas.org/states/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/roseville-electric-utility"
+to = "https://rebateatlas.org/states/california/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/sawnee-emc/"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/sawnee-emc"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/smud/"
+to = "https://rebateatlas.org/utilities/smud/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/smud"
+to = "https://rebateatlas.org/utilities/smud/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/springfield-city-utilities/"
+to = "https://rebateatlas.org/states/missouri/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/springfield-city-utilities"
+to = "https://rebateatlas.org/states/missouri/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/walton-emc/"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/walton-emc"
+to = "https://rebateatlas.org/states/georgia/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/xcel-energy-co/"
+to = "https://rebateatlas.org/states/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/utility-rebates/xcel-energy-co"
+to = "https://rebateatlas.org/states/colorado/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/colorado/"
+to = "https://rebateatlas.org/guides/colorado-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/colorado"
+to = "https://rebateatlas.org/guides/colorado-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/new-jersey/"
+to = "https://rebateatlas.org/guides/new-jersey-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/new-jersey"
+to = "https://rebateatlas.org/guides/new-jersey-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/california/"
+to = "https://rebateatlas.org/guides/california-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/california"
+to = "https://rebateatlas.org/guides/california-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/san-diego-ca/"
+to = "https://rebateatlas.org/guides/san-diego-solar-companies"
+status = 301
+force = true
+
+[[redirects]]
+from = "/best-solar-companies/san-diego-ca"
+to = "https://rebateatlas.org/guides/san-diego-solar-companies"
+status = 301
+force = true
